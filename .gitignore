@@ -15,7 +15,6 @@ __pycache__/
 .hypothesis/
 
 # Local artefacts from the old folder layout
-exchange-core/
 exchange-core.zip
 
 # OS / IDE
