@@ -1,0 +1,15 @@
+5c1727a4-9953-4ec1-960b-125e7e0eeb4e
+fa0e8875-728e-4532-a016-00018937451b
+f5cf3975-efc1-4248-9a1e-f0db7831c682
+f4efbfbe-a31f-4c9e-ab0e-4ab25c8cfeef
+
+{
+  "paidBy": "5c1727a4-9953-4ec1-960b-125e7e0eeb4e",
+  "amount": 400,
+  "participants": [
+    "5c1727a4-9953-4ec1-960b-125e7e0eeb4e",
+    "fa0e8875-728e-4532-a016-00018937451b",
+    "f5cf3975-efc1-4248-9a1e-f0db7831c682",
+    "f4efbfbe-a31f-4c9e-ab0e-4ab25c8cfeef"
+  ]
+}
