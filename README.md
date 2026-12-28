@@ -8,7 +8,8 @@ FastAPI practice projects, collected from `~/Documents/python/fastapi/` so they 
 |---------|------------|-----|
 | `backend-engine/` | Notification backend (API, worker, producer/replayer, Redis/RabbitMQ/Postgres via compose). See its own `README.md`. | `pip install -r requirements.txt`, copy `.env.example`-style env vars into a local `.env` (never commit `.env`), then follow its README / `docker-compose.yml` |
 | `tradeflow/` | Single-file FastAPI app (`main.py`, FastAPI + Pydantic) | `pip install fastapi uvicorn`, then `uvicorn main:app --reload` |
-| `url-shortener/` | Single-file URL shortener (FastAPI, in-memory store) | `pip install fastapi uvicorn`, then `uvicorn main:app --reload` |
+| `url-shortener/` | Single-file URL shortener (FastAPI, in-memory store) | `pip install -r requirements.txt` (or `pip install fastapi uvicorn`), then `uvicorn main:app --reload` |
+| `rate-limiter/` | Single-file rate limiter middleware (FastAPI, in-memory per-IP counter, 5 requests/60s) | `pip install -r requirements.txt`, then `uvicorn main:app --reload` |
 | `exchange-core/` | Mini limit-order exchange (FastAPI, PostgreSQL, Redis, RabbitMQ). See its own `README.md`. Copied here from its standalone repo [ramanpandey18/orderbook](https://github.com/ramanpandey18/orderbook) for now — cleanup/consolidation pending. | See `exchange-core/README.md` (Docker Compose or local Python; needs PostgreSQL) |
 
 Example for the single-file apps:
