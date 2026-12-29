@@ -1,0 +1,5 @@
+docker compose up -d postgres redis rabbitmq   # infra only
+source .venv/bin/activate
+pip install -e ".[dev]"                        # packages only — no Docker involved
+alembic upgrade head                           # create/update tables in that Postgres
+uvicorn app.main:app --port 8000 --workers 1   # local API against localhost:5432

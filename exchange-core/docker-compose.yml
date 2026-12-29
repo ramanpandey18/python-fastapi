@@ -35,6 +35,11 @@ services:
       RABBITMQ_DEFAULT_PASS: exchange
 
   api:
+    # App services are behind the "app" profile: plain `docker compose up`
+    # starts infra only (postgres/redis/rabbitmq) for local development,
+    # so a local uvicorn never fights the container api for :8000/the lease.
+    # Full stack in Docker: docker compose --profile app up --build
+    profiles: ["app"]
     build:
       context: .
       args:
@@ -73,6 +78,7 @@ services:
       retries: 20
 
   worker:
+    profiles: ["app"]
     build:
       context: .
       args:

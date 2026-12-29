@@ -158,7 +158,9 @@ This makes reconciliation possible:
 
 ```bash
 cp .env.example .env
-docker compose up --build
+docker compose --profile app up --build   # full stack incl. api + worker containers
+# Plain `docker compose up` starts infra only (postgres/redis/rabbitmq)
+# for local development against a local uvicorn — see "local Python" below.
 ```
 
 If `registry-1.docker.io` is unreachable from your network, set

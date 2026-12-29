@@ -52,9 +52,9 @@ async def lifespan(app: FastAPI):
         "application_starting",
         extra={"app_env": settings.app_env, "version": app.version},
     )
-    if (
-        settings.jwt_secret == "change-me-in-production-use-32-bytes"
-        and settings.app_env not in ("local", "test")
+    if settings.jwt_secret == "change-me-in-production-use-32-bytes" and settings.app_env not in (
+        "local",
+        "test",
     ):
         logger.warning("JWT_SECRET is using the insecure default value")
     lease = SingleWriterLease()
