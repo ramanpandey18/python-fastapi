@@ -1,0 +1,5 @@
+cd ~/Documents/python/python-fastapi/url-shortener
+source .venv/bin/activate        # deps already installed: fastapi 0.169.1 + fastmcp 4.2.12
+uvicorn main:app --port 8000     # in another terminal:
+.venv/bin/fastmcp list http://127.0.0.1:8000/mcp
+.venv/bin/fastmcp call http://127.0.0.1:8000/mcp create_short_url url=https://example.com
